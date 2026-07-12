@@ -44,3 +44,17 @@ services:
     volumes:
       - /config-plex:/config
       - ${MEDIA_PATH}:/data
+  navidrome:
+    image: deluan/navidrome:latest
+    user: 1000:1000 # should be owner of volumes
+    ports:
+      - "4533:4533"
+    restart: unless-stopped
+    volumes:
+      - ./config-navidrome:/data
+      - ${MEDIA_PATH}/streaming/music:/music:ro
+  substreamer:
+    image: ghenry22/substreamer:latest
+    ports:
+      - "8081:8081"
+    restart: unless-stopped
