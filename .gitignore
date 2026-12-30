@@ -1,3 +1,6 @@
 .env
 /config*
 /data*
+/etc-pihole
+/library
+backup_list*

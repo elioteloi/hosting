@@ -1,6 +1,6 @@
 # bin/bash
 
-ARR=("plex" "jellyfin" "homeassistant" "navidrome" "substreamer")
+ARR=("jellyfin" "homeassistant" "navidrome" "substreamer")
 
 sudo apt install figlet
 
